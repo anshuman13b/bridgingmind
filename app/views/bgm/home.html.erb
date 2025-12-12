@@ -1,0 +1,419 @@
+<!-- Hero Section -->
+<!--<section class="hero-section">-->
+<!--  <div class="container">-->
+<!--    <h1 class="hero-title">We envision a world where all communities have the education, support, and opportunity to shape a better future</h1>-->
+<!--    <p class="hero-subtitle">BridgingMind NGO is developing collective leadership to ensure all individuals can fulfill their potential</p>-->
+<!--    <div class="d-flex gap-3 justify-content-center flex-wrap">-->
+      <%#= link_to "Learn About Our Mission", about_path, class: "btn btn-primary btn-lg px-4" %>
+      <%#= link_to "Get Involved", contacts_path, class: "btn btn-outline-light btn-lg px-4" %>
+<!--    </div>-->
+<!--  </div>-->
+<!--</section>-->
+<!-- Banner Slider -->
+<%= render 'shared/banner_slider' %>
+<!-- Our Purpose Section -->
+<!--<section class="section-padding">-->
+<!--  <div class="container">-->
+<!--    <h2 class="section-title">Our Purpose</h2>-->
+<!--    <p class="section-subtitle">The BridgingMind network is developing collective leadership to ensure all individuals can fulfill their potential</p>-->
+
+
+
+<!--    <div class="row g-4">-->
+<!--      <div class="col-md-4">-->
+<!--        <div class="feature-card">-->
+<!--          <div class="feature-icon">-->
+<!--            <i class="bi bi-people-fill"></i>-->
+<!--          </div>-->
+<!--          <h4>Our Network</h4>-->
+<!--          <p class="text-muted">We are a network of independent organizations across multiple regions, facilitating connection and learning.</p>-->
+<!--        </div>-->
+<!--      </div>-->
+
+<!--      <div class="col-md-4">-->
+<!--        <div class="feature-card">-->
+<!--          <div class="feature-icon">-->
+<!--            <i class="bi bi-lightbulb-fill"></i>-->
+<!--          </div>-->
+<!--          <h4>Our Learning & Insights</h4>-->
+<!--          <p class="text-muted">BridgingMind is a learning network, developing knowledge and insights from communities around the world.</p>-->
+<!--        </div>-->
+<!--      </div>-->
+
+<!--      <div class="col-md-4">-->
+<!--        <div class="feature-card">-->
+<!--          <div class="feature-icon">-->
+<!--            <i class="bi bi-heart-fill"></i>-->
+<!--          </div>-->
+<!--          <h4>For Communities & Alumni</h4>-->
+<!--          <p class="text-muted">Connect with community members and alumni from across the network, explore opportunities, and access resources.</p>-->
+<!--        </div>-->
+<!--      </div>-->
+<!--    </div>-->
+<!--  </div>-->
+<!--</section>-->
+<!-- Our Purpose Section -->
+<section class="section-padding">
+  <div class="container">
+    <h2 class="section-title">Our Purpose</h2>
+    <p class="section-subtitle">The BridgingMind network is developing collective leadership to ensure all individuals can fulfill their potential</p>
+
+    <!-- Icon Cards Section -->
+    <div class="row row-cols-1 row-cols-lg-4 icon-cards gx-4 gy-4 mt-5">
+
+      <!-- Card 1: Our Purpose -->
+      <div class="col">
+        <div class="icon-card d-flex flex-column p-4 text-center h-100 position-relative bg-color-light-red">
+          <div class="mt-3">
+            <div class="mb-4">
+              <div class="feature-icon">
+                <i class="bi bi-bullseye"></i>
+              </div>
+            </div>
+            <h4 class="mb-2">Our Purpose</h4>
+            <p class="text-muted">
+              The BridgingMind network is developing collective leadership to ensure all children can fulfill their potential
+            </p>
+          </div>
+          <div class="mt-auto mb-3">
+            <div class="fs-3 d-none d-lg-block mx-auto mt-n3 mb-n2">—</div>
+            <div class="row flex-wrap justify-content-center gap-3 mx-n2">
+              <div class="col-auto px-2 cta-link my-n2">
+                <%#= link_to "Learn more", about_path, class: "btn btn-primary my-2 px-4 stretched-link" %>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Our Network -->
+      <div class="col">
+        <div class="icon-card d-flex flex-column p-4 text-center h-100 position-relative bg-color-light-teal">
+          <div class="mt-3">
+            <div class="mb-4">
+              <div class="feature-icon">
+                <i class="bi bi-globe"></i>
+              </div>
+            </div>
+            <h4 class="mb-2">Our Network</h4>
+            <p class="text-muted">
+              We are a network of independent organizations across multiple regions, facilitating connection and learning
+            </p>
+          </div>
+          <div class="mt-auto mb-3">
+            <div class="fs-3 d-none d-lg-block mx-auto mt-n3 mb-n2">—</div>
+            <div class="row flex-wrap justify-content-center gap-3 mx-n2">
+              <div class="col-auto px-2 cta-link my-n2">
+                <%#= link_to "Learn more", about_path, class: "btn btn-primary my-2 px-4 stretched-link" %>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Our Learning & Insights -->
+      <div class="col">
+        <div class="icon-card d-flex flex-column p-4 text-center h-100 position-relative bg-color-light-orange">
+          <div class="mt-3">
+            <div class="mb-4">
+              <div class="feature-icon">
+                <i class="bi bi-search"></i>
+              </div>
+            </div>
+            <h4 class="mb-2">Our Learning & Insights</h4>
+            <p class="text-muted">
+              BridgingMind is a learning network, developing knowledge and insights from communities around the world
+            </p>
+          </div>
+          <div class="mt-auto mb-3">
+            <div class="fs-3 d-none d-lg-block mx-auto mt-n3 mb-n2">—</div>
+            <div class="row flex-wrap justify-content-center gap-3 mx-n2">
+              <div class="col-auto px-2 cta-link my-n2">
+                <%#= link_to "Learn more", about_path, class: "btn btn-primary my-2 px-4 stretched-link" %>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: For Communities & Alumni -->
+      <div class="col">
+        <div class="icon-card d-flex flex-column p-4 text-center h-100 position-relative bg-color-light-grey">
+          <div class="mt-3">
+            <div class="mb-4">
+              <div class="feature-icon">
+                <i class="bi bi-mortarboard"></i>
+              </div>
+            </div>
+            <h4 class="mb-2">For Communities & Alumni</h4>
+            <p class="text-muted">
+              Connect with community members and alumni from across the network, explore opportunities, and access resources
+            </p>
+          </div>
+          <div class="mt-auto mb-3">
+            <div class="fs-3 d-none d-lg-block mx-auto mt-n3 mb-n2">—</div>
+            <div class="row flex-wrap justify-content-center gap-3 mx-n2">
+              <div class="col-auto px-2 cta-link my-n2">
+                <%#= link_to "Learn more", contacts_path, class: "btn btn-primary my-2 px-4 stretched-link" %>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- What We Do Section -->
+<section class="section-padding bg-light">
+  <div class="container">
+    <h2 class="section-title">What We Do</h2>
+    <p class="section-subtitle">BridgingMind is a volunteer-led movement bringing modern learning into Madarsas. We blend tradition with technology so every child gains the tools, confidence, and dignity to dream bigger. When students know they matter, everything changes.</p>
+
+    <div class="row row-cols-1 row-cols-lg-4 icon-cards gx-4 gy-4 mt-5">
+      <div class="col-lg-4">
+        <div class="icon-card d-flex flex-column p-4 text-center h-100 position-relative bg-color-light-grey">
+          <div class="feature-card">
+            <div class="mb-4">
+              <div class="feature-icon">
+                <i class="bi bi-mortarboard-fill"></i>
+              </div>
+            </div>
+            <h4>Education Programs</h4>
+            <p class="text-muted">Providing quality education resources, digital literacy training, and vocational skills development to empower individuals for better opportunities.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="icon-card d-flex flex-column p-4 text-center h-100 position-relative bg-color-light-grey">
+          <div class="feature-card">
+            <div class="mb-4">
+              <div class="feature-icon">
+                <i class="bi bi-person-check"></i>
+              </div>
+            </div>
+            <h4>Confidence & Belonging</h4>
+            <p class="text-muted">Students make measurable progress in core subjects and digital readiness, while children feel seen, valued, and empowered to step confidently into new worlds.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="icon-card d-flex flex-column p-4 text-center h-100 position-relative bg-color-light-grey">
+          <div class="feature-card">
+            <div class="mb-4">
+              <div class="feature-icon">
+                <i class="bi bi-people"></i>
+              </div>
+            </div>
+            <h4>Community Development</h4>
+            <p class="text-muted">Building stronger communities through sustainable development projects, and social empowerment initiatives. Our mentors gain empathy, leadership, and purpose through service.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-4">
+      <%= link_to "Learn more", about_path, class: "btn btn-primary" %>
+    </div>
+  </div>
+</section>
+
+<!-- Impact Stats -->
+<section class="stats-section section-padding">
+  <div class="container">
+    <h2 class="section-title">Our Impact</h2>
+
+    <div class="row g-4">
+      <div class="col-6 col-lg-3">
+        <div class="stat-card">
+          <span class="stat-number">5,000+</span>
+          <div class="stat-label">Individuals Educated</div>
+        </div>
+      </div>
+
+      <div class="col-6 col-lg-3">
+        <div class="stat-card">
+          <span class="stat-number">100+</span>
+          <div class="stat-label">Communities Served</div>
+        </div>
+      </div>
+
+      <div class="col-6 col-lg-3">
+        <div class="stat-card">
+          <span class="stat-number">200+</span>
+          <div class="stat-label">Volunteers Engaged</div>
+        </div>
+      </div>
+
+      <div class="col-6 col-lg-3">
+        <div class="stat-card">
+          <span class="stat-number">15+</span>
+          <div class="stat-label">Partner Organizations</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Success Stories -->
+<section class="section-padding">
+  <div class="container">
+    <h2 class="section-title">Success Stories</h2>
+
+    <div class="row g-4">
+      <div class="col-lg-6">
+        <div class="story-card">
+          <h5 class="mb-3">Digital Literacy Program</h5>
+          <p class="text-muted mb-3">"Thanks to BridgingMind's digital literacy program, I was able to start my own online business and support my family. The skills I learned changed my life!"</p>
+          <div class="text-end">
+            <small class="text-primary fw-semibold">- Maria, Program Participant</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="story-card">
+          <h5 class="mb-3">Community Health Initiative</h5>
+          <p class="text-muted mb-3">"The mental health workshops helped our community address trauma and build resilience. We're now stronger and more connected than ever before."</p>
+          <div class="text-end">
+            <small class="text-primary fw-semibold">- Community Leader</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Call to Action -->
+<section class="cta-section">
+  <div class="container">
+    <h2 class="mb-3">Ready to Make a Difference?</h2>
+    <p class="mb-4">Join us in our mission to create lasting positive change in communities.</p>
+    <div class="d-flex gap-3 justify-content-center flex-wrap">
+      <%= link_to "Contact Us Today", contacts_path, class: "btn btn-light btn-lg px-4" %>
+      <%= link_to "Learn More About Us", about_path, class: "btn btn-outline-light btn-lg px-4" %>
+      <%= link_to "Become a Volunteer", contacts_path, class: "btn btn-outline-light btn-lg px-4" %>
+    </div>
+  </div>
+</section>
+
+<style>
+    /* Icon Cards Styles */
+    .icon-cards {
+        margin-top: 3rem;
+    }
+
+    .icon-card {
+        border-radius: 8px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        border: none;
+    }
+
+    .icon-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    /* Background Colors */
+    .bg-color-light-red {
+        background-color: #ffe6e6 !important;
+    }
+
+    .bg-color-light-teal {
+        background-color: #e6f3f3 !important;
+    }
+
+    .bg-color-light-orange {
+        background-color: #fff0e6 !important;
+    }
+
+    .bg-color-light-grey {
+        background-color: #f8f9fa !important;
+    }
+
+    /* Feature Icons */
+    .feature-icon {
+        width: 64px;
+        height: 64px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .feature-icon i {
+        font-size: 1.8rem;
+        color: var(--primary-color);
+    }
+
+    /* Card Typography */
+    .icon-card h4 {
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 1rem;
+    }
+
+    .icon-card .text-muted {
+        font-size: 0.9rem;
+        line-height: 1.5;
+        margin-bottom: 1.5rem;
+    }
+
+    /* Separator Line */
+    .icon-card .fs-3 {
+        color: #dee2e6;
+        line-height: 1;
+    }
+
+    /* Button Styles */
+    .icon-card .btn {
+        background: var(--primary-color);
+        border: none;
+        border-radius: 25px;
+        padding: 0.5rem 1.5rem;
+        font-size: 0.9rem;
+        font-weight: 500;
+        transition: all 0.3s ease;
+    }
+
+    .icon-card .btn:hover {
+        background: var(--primary-dark);
+        transform: translateY(-2px);
+    }
+
+    /* Stretched Link */
+    .stretched-link::after {
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 1;
+        content: "";
+    }
+
+    /* Responsive Design */
+    @media (max-width: 992px) {
+        .icon-cards {
+            margin-top: 2rem;
+        }
+
+        .icon-card {
+            margin-bottom: 1.5rem;
+        }
+
+        .feature-icon {
+            width: 56px;
+            height: 56px;
+        }
+
+        .feature-icon i {
+            font-size: 1.5rem;
+        }
+    }
+</style>

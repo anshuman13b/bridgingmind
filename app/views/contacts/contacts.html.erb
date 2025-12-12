@@ -1,0 +1,400 @@
+<!-- app/views/bgm/contacts.html.erb -->
+<div class="contact-page">
+  <!-- Hero Section -->
+
+  <section class="hero-section" style="background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('<%= asset_path('contact-banner.jpg') %>'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+    <div class="container">
+      <div class="row text-center">
+        <div class="col-lg-8 mx-auto">
+          <h1 class="display-4 fw-bold mb-4 text-white">Contact Us</h1>
+          <p class="lead text-white">Get in touch with us to learn more about our work or to discuss potential collaborations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Information Section -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="row g-4">
+
+          <div class="col-lg-4">
+            <div class="icon-card p-4 text-center bg-color-light-grey">
+              <div class="feature-card">
+                <div class="mb-4">
+                  <div class="feature-icon">
+                    <i class="bi bi-geo-alt-fill"></i>
+                  </div>
+                </div>
+                <h4>Our Address</h4>
+                <p class="text-muted"><%= @ngo_contact[:address] %></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="icon-card d-flex flex-column p-4 text-center h-100 position-relative bg-color-light-grey">
+              <div class="feature-card">
+                <div class="mb-4">
+                  <div class="feature-icon">
+                    <i class="bi bi-phone-fill"></i>
+                  </div>
+                </div>
+                <h4>Phone Number</h4>
+                <p class="text-muted"><%= @ngo_contact[:phone] %></p>
+              </div>
+            </div>
+          </div>
+
+        <div class="col-lg-4">
+          <div class="icon-card d-flex flex-column p-4 text-center h-100 position-relative bg-color-light-grey">
+            <div class="feature-card">
+              <div class="mb-4">
+                <div class="feature-icon">
+                  <i class="bi bi-envelope-fill"></i>
+                </div>
+              </div>
+              <h4>Email Address</h4>
+              <p class="text-muted"><%= @ngo_contact[:email] %></p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form Section -->
+  <section class="section-padding bg-light">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 mx-auto">
+          <div class="card">
+            <div class="card-body p-5">
+              <h2 class="section-title text-center mb-5">Send Us a Message</h2>
+
+              <% if flash[:success] %>
+                <div class="alert alert-success alert-dismissible fade show" role="alert">
+                  <%= flash[:success] %>
+                  <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </div>
+              <% end %>
+
+              <% if flash[:error] %>
+                <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                  <%= flash[:error] %>
+                  <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </div>
+              <% end %>
+
+              <%= form_tag('/submit_contact', method: :post, class: 'contact-form') do %>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="name" class="form-label">Full Name *</label>
+                    <%= text_field_tag 'name', nil, class: 'form-control', required: true %>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">Email Address *</label>
+                    <%= email_field_tag 'email', nil, class: 'form-control', required: true %>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="phone" class="form-label">Phone Number</label>
+                    <%= telephone_field_tag 'phone', nil, class: 'form-control' %>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="subject" class="form-label">Subject</label>
+                    <%= select_tag 'subject',
+                                   options_for_select([
+                                                        ['Select a subject', ''],
+                                                        ['General Inquiry', 'General Inquiry'],
+                                                        ['Partnership', 'Partnership'],
+                                                        ['Volunteer', 'Volunteer'],
+                                                        ['Donation', 'Donation'],
+                                                        ['Project Information', 'Project Information'],
+                                                        ['Other', 'Other']
+                                                      ]),
+                                   class: 'form-select' %>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="message" class="form-label">Message *</label>
+                    <%= text_area_tag 'message', nil, class: 'form-control', rows: 5, placeholder: 'Please tell us how we can help you...', required: true %>
+                  </div>
+
+                  <div class="col-12 text-center">
+                    <%= submit_tag 'Send Message', class: 'btn btn-primary btn-lg' %>
+                  </div>
+                </div>
+              <% end %>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Office Hours Section -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 mx-auto">
+          <div class="card">
+            <div class="card-body p-5">
+              <h3 class="text-center mb-4">Office Hours</h3>
+
+              <div class="row g-4">
+                <div class="col-md-6">
+                  <h5 class="text-primary">Weekdays</h5>
+                  <div class="d-flex justify-content-between">
+                    <span>Monday - Friday</span>
+                    <span>9:00 AM - 6:00 PM</span>
+                  </div>
+                  <hr>
+                  <div class="d-flex justify-content-between">
+                    <span>Saturday</span>
+                    <span>9:00 AM - 2:00 PM</span>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <h5 class="text-primary">Contact Methods</h5>
+                  <ul class="list-unstyled">
+                    <li><i class="fas fa-phone me-2"></i>Phone: <%= @ngo_contact[:phone] %></li>
+                    <li><i class="fas fa-envelope me-2"></i>Email: <%= @ngo_contact[:email] %></li>
+                    <li><i class="fas fa-clock me-2"></i>Response Time: Within 24 hours</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="text-center mt-4">
+                <p class="mb-3">For urgent matters, please call us directly.</p>
+                <a href="tel:<%= @ngo_contact[:phone] %>" class="btn btn-primary">
+                  <i class="fas fa-phone me-2"></i>Call Now
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section-padding bg-light">
+    <div class="container">
+      <div class="row text-center">
+        <div class="col-lg-8 mx-auto">
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Find answers to common questions about our organization and services.</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-8 mx-auto">
+          <div class="accordion" id="faqAccordion">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                  How can I partner with your organization?
+                </button>
+              </h2>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  You can partner with us by submitting a partnership inquiry through our collaborations page. We work with organizations on IEC materials development, training programs, and community development projects.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                  What types of projects do you work on?
+                </button>
+              </h2>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  We work on various projects including women empowerment, education initiatives, healthcare awareness, community development, and capacity building programs.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                  How can I volunteer with your organization?
+                </button>
+              </h2>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  We welcome volunteers who are passionate about community development. Please contact us with your interests and skills, and we'll discuss potential opportunities.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                  Do you provide training materials?
+                </button>
+              </h2>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Yes, we design and develop contextual training materials including posters, pamphlets, booklets, flip-charts, and training modules for grassroots organizations.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section-padding" style="background: #75b798; color: white;">
+    <div class="container">
+      <div class="row text-center">
+        <div class="col-lg-8 mx-auto">
+          <h2 class="mb-4">Ready to Get Started?</h2>
+          <p class="lead mb-5">Contact us today to discuss how we can work together to create positive change.</p>
+          <div class="d-flex flex-wrap justify-content-center gap-3">
+            <a href="tel:<%= @ngo_contact[:phone] %>" class="btn btn-light btn-lg">
+              <i class="fas fa-phone me-2"></i>Call Us
+            </a>
+            <a href="mailto:<%= @ngo_contact[:email] %>" class="btn btn-outline-light btn-lg">
+              <i class="fas fa-envelope me-2"></i>Email Us
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<style>
+    /* Icon Cards Styles */
+    .icon-cards {
+        margin-top: 3rem;
+    }
+
+    .icon-card {
+        border-radius: 8px;
+        /*transition: transform 0.3s ease, box-shadow 0.3s ease;*/
+        border: none;
+    }
+
+    /*.icon-card:hover {*/
+    /*    transform: translateY(-5px);*/
+    /*    box-shadow: 0 10px 25px rgba(0,0,0,0.1);*/
+    /*}*/
+
+    /* Background Colors */
+    .bg-color-light-red {
+        background-color: #ffe6e6 !important;
+    }
+
+    .bg-color-light-teal {
+        background-color: #e6f3f3 !important;
+    }
+
+    .bg-color-light-orange {
+        background-color: #fff0e6 !important;
+    }
+
+    .bg-color-light-grey {
+        background-color: #f8f9fa !important;
+    }
+
+    /* Feature Icons */
+    .feature-icon {
+        width: 64px;
+        height: 64px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .feature-icon i {
+        font-size: 1.8rem;
+        color: var(--primary-color);
+    }
+
+    /* Card Typography */
+    .icon-card h4 {
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 1rem;
+    }
+
+    .icon-card .text-muted {
+        font-size: 0.9rem;
+        line-height: 1.5;
+        margin-bottom: 1.5rem;
+    }
+
+    /* Separator Line */
+    .icon-card .fs-3 {
+        color: #dee2e6;
+        line-height: 1;
+    }
+
+    /* Button Styles */
+    .icon-card .btn {
+        background: var(--primary-color);
+        border: none;
+        border-radius: 25px;
+        padding: 0.5rem 1.5rem;
+        font-size: 0.9rem;
+        font-weight: 500;
+        /*transition: all 0.3s ease;*/
+    }
+
+    /*.icon-card .btn:hover {*/
+    /*    background: var(--primary-dark);*/
+    /*    transform: translateY(-2px);*/
+    /*}*/
+
+
+    /* Stretched Link */
+    .stretched-link::after {
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 1;
+        content: "";
+    }
+
+    .feature-card:hover {
+        transform: unset;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    }
+
+    /* Responsive Design */
+    @media (max-width: 992px) {
+        .icon-cards {
+            margin-top: 2rem;
+        }
+
+        .icon-card {
+            margin-bottom: 1.5rem;
+        }
+
+        .feature-icon {
+            width: 56px;
+            height: 56px;
+        }
+
+        .feature-icon i {
+            font-size: 1.5rem;
+        }
+    }
+</style>

@@ -1,0 +1,68 @@
+<!-- app/views/contact_mailer/thank_you_email.html.erb -->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta content='text/html; charset=UTF-8' http-equiv='Content-Type' />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="margin: 0; padding: 20px; font-family: Arial, sans-serif; line-height: 1.6; color: #333; background-color: #f9f9f9;">
+<div style="max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+
+  <!-- Header -->
+  <div style="background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); padding: 30px 20px; text-align: center;">
+    <h1 style="color: white; margin: 0; font-size: 28px;">BridgingMind</h1>
+    <p style="color: rgba(255,255,255,0.9); margin: 10px 0 0 0; font-size: 14px;">Connecting Minds, Building Futures</p>
+  </div>
+
+  <!-- Content -->
+  <div style="padding: 40px 30px;">
+    <h2 style="color: #1f2937; margin-top: 0; border-bottom: 2px solid #e5e7eb; padding-bottom: 15px;">
+      Thank You for Contacting Us!
+    </h2>
+
+    <p style="font-size: 16px;">Dear <strong><%= @name %></strong>,</p>
+
+    <p>Thank you for reaching out to BridgingMind Foundation. We have received your message and appreciate you taking the time to contact us.</p>
+
+    <div style="background-color: #f0f9ff; border-left: 4px solid #0ea5e9; padding: 15px 20px; margin: 25px 0; border-radius: 0 4px 4px 0;">
+      <p style="margin: 0; color: #0369a1;"><strong>What happens next?</strong><br>
+        Our team will review your inquiry and get back to you within <strong>24 hours</strong>.</p>
+    </div>
+
+    <p>In the meantime, you can explore our work and resources on our website.</p>
+
+    <div style="text-align: center; margin: 30px 0;">
+      <a href="https://bridgingmind.org" style="display: inline-block; background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); color: white; text-decoration: none; padding: 12px 30px; border-radius: 6px; font-weight: bold; font-size: 15px;">
+        Visit Our Website
+      </a>
+    </div>
+
+    <p style="border-top: 1px solid #e5e7eb; padding-top: 20px; margin-top: 30px;">
+      Best regards,<br>
+      <strong>The BridgingMind Team</strong>
+    </p>
+  </div>
+
+  <!-- Footer -->
+  <div style="background-color: #f8fafc; padding: 25px 30px; border-top: 1px solid #e5e7eb; font-size: 13px; color: #6b7280;">
+    <div style="text-align: center; margin-bottom: 15px;">
+      <a href="https://bridgingmind.org" style="color: #6b7280; text-decoration: none; margin: 0 10px;">Home</a> |
+      <a href="https://bridgingmind.org/about" style="color: #6b7280; text-decoration: none; margin: 0 10px;">About</a> |
+      <a href="https://bridgingmind.org/contact" style="color: #6b7280; text-decoration: none; margin: 0 10px;">Contact</a> |
+      <a href="https://bridgingmind.org/privacy" style="color: #6b7280; text-decoration: none; margin: 0 10px;">Privacy</a>
+    </div>
+
+    <p style="text-align: center; margin: 0; line-height: 1.5;">
+      BridgingMind Foundation<br>
+      <a href="mailto:hello@bridgingmind.org" style="color: #4f46e5;">hello@bridgingmind.org</a><br>
+      https://bridgingmind.org
+    </p>
+
+    <p style="text-align: center; margin: 15px 0 0 0; font-size: 12px; color: #9ca3af; border-top: 1px solid #e5e7eb; padding-top: 15px;">
+      &copy; <%= Time.now.year %> BridgingMind Foundation. All rights reserved.<br>
+      <em>This is an automated email. Please do not reply to this message.</em>
+    </p>
+  </div>
+</div>
+</body>
+</html>

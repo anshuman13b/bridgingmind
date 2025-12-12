@@ -1,0 +1,56 @@
+<footer class="bg-dark text-light pt-5 pb-3 ">
+  <div class="container">
+
+    <div class="row g-4">
+
+      <!-- NGO Info -->
+      <div class="col-md-3">
+        <h4 class="fw-bold">BridgingMind NGO</h4>
+        <p class="small text-white-50">
+          Connecting communities through education, mental health support, and empowerment initiatives.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-3">
+        <h5 class="fw-semibold mb-3">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><%= link_to "Home", root_path, class: "text-white-50 text-decoration-none d-block mb-1" %></li>
+          <li><%= link_to "About Us", about_path, class: "text-white-50 text-decoration-none d-block mb-1" %></li>
+          <li><%= link_to "Contact", contacts_path, class: "text-white-50 text-decoration-none d-block mb-1" %></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-md-3">
+        <h5 class="fw-semibold mb-3">Contact Info</h5>
+
+        <p class="small text-white-50 mb-1"><i class="bi bi-envelope me-2"></i> hello@bridgingmind.org</p>
+        <p class="small text-white-50 mb-1"><i class="bi bi-telephone me-2"></i> +91 8285331654</p>
+        <p class="small text-white-50 mb-1"><i class="bi bi-geo-alt me-2"></i> Chakashraf, Nirpur, Samastipur, Bihar, 842002</p>
+      </div>
+
+      <!-- Social -->
+      <div class="col-md-3">
+        <h5 class="fw-semibold mb-3">Follow Us</h5>
+
+        <div class="d-flex flex-column gap-2">
+          <a href="#" class="text-white-50 text-decoration-none"><i class="bi bi-facebook me-2"></i> Facebook</a>
+          <a href="#" class="text-white-50 text-decoration-none"><i class="bi bi-twitter me-2"></i> Twitter</a>
+          <a href="#" class="text-white-50 text-decoration-none"><i class="bi bi-instagram me-2"></i> Instagram</a>
+          <a href="#" class="text-white-50 text-decoration-none"><i class="bi bi-linkedin me-2"></i> LinkedIn</a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="border-secondary mt-4">
+
+    <!-- Footer Bottom -->
+    <div class="text-center small text-white-50">
+      <p class="mb-0">&copy; <%= Date.current.year %> BridgingMind NGO. All rights reserved.</p>
+      <p class="mb-0">Connecting communities, building futures.</p>
+    </div>
+
+  </div>
+</footer>

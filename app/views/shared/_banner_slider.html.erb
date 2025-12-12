@@ -1,0 +1,128 @@
+<!-- Banner Slider Section -->
+<section class="banner-slider">
+  <div id="heroCarousel" class="carousel slide">
+    <!-- Indicators -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+
+    <!-- Slides -->
+    <div class="carousel-inner">
+      <!-- Slide 1 -->
+      <div class="carousel-item active" data-bs-interval="5000">
+        <div class="slide-content" style="background: linear-gradient(135deg, rgba(102, 126, 234, 0.9), rgba(118, 75, 162, 0.9)), url('<%= asset_path('slide1.jpg') %>');">
+          <div class="container">
+            <h1 class="hero-title">We envision a world where all communities have the education, support, and opportunity to shape a better future</h1>
+            <p class="hero-subtitle">BridgingMind NGO is developing collective leadership to ensure all individuals can fulfill their potential</p>
+            <div class="d-flex gap-3 justify-content-center flex-wrap">
+              <%= link_to "Learn About Our Mission", about_path, class: "btn btn-primary btn-lg px-4" %>
+              <%= link_to "Get Involved", contacts_path, class: "btn btn-outline-light btn-lg px-4" %>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item" data-bs-interval="5000">
+        <div class="slide-content" style="background: linear-gradient(135deg, rgba(52, 152, 219, 0.9), rgba(41, 128, 185, 0.9)), url('<%= asset_path('slide2.jpg') %>');">
+          <div class="container">
+            <h1 class="hero-title">Empowering Communities Through Education and Mental Health Support</h1>
+            <p class="hero-subtitle">Join us in creating sustainable change through innovative programs and community-driven solutions</p>
+            <div class="d-flex gap-3 justify-content-center flex-wrap">
+              <%= link_to "View Programs", "#", class: "btn btn-primary btn-lg px-4" %>
+              <%= link_to "Support Us", "#", class: "btn btn-outline-light btn-lg px-4" %>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-item" data-bs-interval="5000">
+        <div class="slide-content" style="background: linear-gradient(135deg, rgba(231, 76, 60, 0.9), rgba(192, 57, 43, 0.9)), url('<%= asset_path('slide3.jpg') %>');">
+          <div class="container">
+            <h1 class="hero-title">Building Stronger Communities Together</h1>
+            <p class="hero-subtitle">Your support helps us reach more individuals and create lasting positive impact across the globe</p>
+            <div class="d-flex gap-3 justify-content-center flex-wrap">
+              <%= link_to "Success Stories", "#", class: "btn btn-primary btn-lg px-4" %>
+              <%= link_to "Join as Volunteer", "#", class: "btn btn-outline-light btn-lg px-4" %>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</section>
+
+<style>
+    /* Your existing CSS remains the same */
+    .banner-slider {
+        height: 80vh;
+        min-height: 500px;
+        max-height: 900px;
+        overflow: hidden;
+    }
+
+    #heroCarousel,
+    #heroCarousel .carousel-inner,
+    #heroCarousel .carousel-item,
+    #heroCarousel .slide-content {
+        height: 100%;
+    }
+
+    .slide-content {
+        background-size: cover !important;
+        background-position: center !important;
+        background-repeat: no-repeat !important;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: white;
+        padding: 2rem 0;
+    }
+
+    @media (max-width: 768px) {
+        .banner-slider {
+            height: 70vh;
+            min-height: 400px;
+        }
+        .hero-title {
+            font-size: 2rem !important;
+        }
+        .hero-subtitle {
+            font-size: 1.1rem !important;
+        }
+    }
+    @media (max-width: 576px) {
+        .banner-slider {
+            height: 60vh;
+            min-height: 350px;
+        }
+    }
+</style>
+
+<script>
+    // Simple initialization without removing attributes
+    document.addEventListener('DOMContentLoaded', function() {
+        console.log('Initializing carousel...');
+
+        const carouselEl = document.getElementById('heroCarousel');
+        if (carouselEl) {
+            // Simply create new carousel instance
+            const carousel = new bootstrap.Carousel(carouselEl);
+            console.log('Carousel should be working now!');
+        }
+    });
+</script>

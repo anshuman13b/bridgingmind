@@ -50,7 +50,7 @@ module Bridgingmind
     config.load_defaults 8.0
 
     # Since ActiveRecord is disabled, avoid anything relying on DB
-    config.active_record.migration_error = :ignore if defined?(ActiveRecord)
+    # config.active_record.migration_error = :ignore if defined?(ActiveRecord)
 
     config.autoload_lib(ignore: %w[assets tasks])
 

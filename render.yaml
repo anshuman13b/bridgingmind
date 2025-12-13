@@ -2,12 +2,13 @@ services:
   - type: web
     name: bridgingmind
     env: ruby
-    repo: https://github.com/YOUR_USERNAME/YOUR_REPO
+    repo: https://github.com/YOUR_USERNAME/bridgingmind   # Replace with your GitHub repo URL
     branch: main
-    buildCommand: "./bin/render-build.sh"
+    buildCommand: "bash bin/render-build.sh"
     startCommand: "bundle exec puma -C config/puma.rb"
     envVars:
       - key: RAILS_MASTER_KEY
+        value: bd59fc24f4367d8cb87f6f055fca8308                 # Replace with your Rails master key
         sync: false
       - key: RAILS_ENV
         value: production

@@ -12,7 +12,7 @@ Rails.application.configure do
   }
 
   # no active storage (safe to keep but won't be used)
-  config.active_storage.service = :local
+  # config.active_storage.service = :local
 
   config.assume_ssl = true
   config.force_ssl = true
